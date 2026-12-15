@@ -1,0 +1,15 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "routes",
+  "name": "路由被完全遮蔽：第二条永远轮不到",
+  "routes": [
+    {
+      "id": "route-admin",
+      "pattern": "^/admin/.*"
+    },
+    {
+      "id": "route-export",
+      "pattern": "^/admin/export$"
+    }
+  ]
+}

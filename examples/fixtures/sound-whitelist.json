@@ -1,0 +1,27 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "whitelist",
+  "name": "健全白名单：允许与拒绝不相交，require 被覆盖",
+  "allow": [
+    {
+      "id": "allow-api",
+      "pattern": "^/api/"
+    },
+    {
+      "id": "allow-health",
+      "pattern": "^/health$"
+    }
+  ],
+  "deny": [
+    {
+      "id": "deny-admin",
+      "pattern": "^/admin/"
+    }
+  ],
+  "require": [
+    {
+      "id": "req-v1",
+      "pattern": "^/api/v1/"
+    }
+  ]
+}

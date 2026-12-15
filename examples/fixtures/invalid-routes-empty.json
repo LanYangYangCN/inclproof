@@ -1,0 +1,6 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "routes",
+  "name": "x",
+  "routes": []
+}

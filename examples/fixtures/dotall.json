@@ -1,0 +1,18 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "whitelist",
+  "name": "s 标志让 . 匹配换行，allow 与 deny 在 a\\nb 上重叠",
+  "allow": [
+    {
+      "id": "allow-dot",
+      "pattern": "^a.b$",
+      "flags": "s"
+    }
+  ],
+  "deny": [
+    {
+      "id": "deny-nl",
+      "pattern": "^a\\nb$"
+    }
+  ]
+}

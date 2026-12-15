@@ -1,0 +1,18 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "migration",
+  "name": "迁移声明 superset：允许新增，不允许丢失",
+  "before": [
+    {
+      "id": "v1",
+      "pattern": "^/v1/.*"
+    }
+  ],
+  "after": [
+    {
+      "id": "v2",
+      "pattern": "^/v[12]/.*"
+    }
+  ],
+  "expect": "superset"
+}

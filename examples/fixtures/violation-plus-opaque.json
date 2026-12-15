@@ -1,0 +1,21 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "whitelist",
+  "name": "既有可复现的违规，也有 opaque 模式：violation 优先",
+  "allow": [
+    {
+      "id": "allow-api",
+      "pattern": "^/api/"
+    }
+  ],
+  "deny": [
+    {
+      "id": "deny-admin",
+      "pattern": "^/api/admin"
+    },
+    {
+      "id": "deny-look",
+      "pattern": "^(?!health).*"
+    }
+  ]
+}

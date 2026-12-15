@@ -1,0 +1,18 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "migration",
+  "name": "迁移声明 subset：允许收窄，不允许新增",
+  "before": [
+    {
+      "id": "v12",
+      "pattern": "^/v[12]/.*"
+    }
+  ],
+  "after": [
+    {
+      "id": "v1",
+      "pattern": "^/v1/.*"
+    }
+  ],
+  "expect": "subset"
+}

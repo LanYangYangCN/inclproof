@@ -1,0 +1,19 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "routes",
+  "name": "首匹配路由表：三条互不相交",
+  "routes": [
+    {
+      "id": "route-api",
+      "pattern": "^/api/"
+    },
+    {
+      "id": "route-admin",
+      "pattern": "^/admin/"
+    },
+    {
+      "id": "route-health",
+      "pattern": "^/health$"
+    }
+  ]
+}

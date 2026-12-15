@@ -1,0 +1,17 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "whitelist",
+  "name": "空语言 deny：[] 匹配不到任何字符串（仅提示）",
+  "allow": [
+    {
+      "id": "allow-api",
+      "pattern": "^/api/"
+    }
+  ],
+  "deny": [
+    {
+      "id": "deny-dead",
+      "pattern": "[]"
+    }
+  ]
+}

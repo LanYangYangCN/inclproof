@@ -1,0 +1,15 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "whitelist",
+  "name": "反向引用超出可证明片段 → 弃权",
+  "allow": [
+    {
+      "id": "allow-api",
+      "pattern": "^/api/"
+    },
+    {
+      "id": "allow-dup",
+      "pattern": "^(a+)\\1$"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "whitelist",
+  "name": "require 里有不被 allow 覆盖的输入",
+  "allow": [
+    {
+      "id": "allow-api",
+      "pattern": "^/api/"
+    }
+  ],
+  "require": [
+    {
+      "id": "req-v1",
+      "pattern": "^/api/v1/"
+    },
+    {
+      "id": "req-legacy",
+      "pattern": "^/v1/"
+    }
+  ]
+}

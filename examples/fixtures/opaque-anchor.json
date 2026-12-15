@@ -1,0 +1,11 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "whitelist",
+  "name": "顶层交替带锚点（^a|b$）语义不同 → 弃权",
+  "allow": [
+    {
+      "id": "allow-mixed",
+      "pattern": "^a|b$"
+    }
+  ]
+}

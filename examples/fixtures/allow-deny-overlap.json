@@ -1,0 +1,17 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "whitelist",
+  "name": "allow 与 deny 重叠：/api/admin 同时命中两边",
+  "allow": [
+    {
+      "id": "allow-api",
+      "pattern": "^/api/"
+    }
+  ],
+  "deny": [
+    {
+      "id": "deny-admin",
+      "pattern": "^/api/admin"
+    }
+  ]
+}

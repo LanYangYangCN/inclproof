@@ -1,0 +1,17 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "whitelist",
+  "name": "没有 s 标志时 . 不匹配换行：两者不相交",
+  "allow": [
+    {
+      "id": "allow-dot",
+      "pattern": "^a.b$"
+    }
+  ],
+  "deny": [
+    {
+      "id": "deny-nl",
+      "pattern": "^a\\nb$"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "whitelist",
+  "name": "x",
+  "allow": [
+    {
+      "pattern": "a",
+      "flags": "zz"
+    }
+  ]
+}

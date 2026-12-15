@@ -1,0 +1,12 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "migration",
+  "name": "x",
+  "before": [
+    "a"
+  ],
+  "after": [
+    "b"
+  ],
+  "expect": "equal"
+}

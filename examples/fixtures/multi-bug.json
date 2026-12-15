@@ -1,0 +1,27 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "whitelist",
+  "name": "多处问题叠加：重叠 + 必保未覆盖 + 冗余 allow",
+  "allow": [
+    {
+      "id": "allow-api",
+      "pattern": "^/api/"
+    },
+    {
+      "id": "allow-api-v1",
+      "pattern": "^/api/v1$"
+    }
+  ],
+  "deny": [
+    {
+      "id": "deny-admin",
+      "pattern": "^/api/admin"
+    }
+  ],
+  "require": [
+    {
+      "id": "req-v2",
+      "pattern": "^/v2/"
+    }
+  ]
+}

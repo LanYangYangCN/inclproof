@@ -1,0 +1,17 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "whitelist",
+  "name": "\\u00e9 与字面量 é 是同一个码元：allow 与 deny 重叠",
+  "allow": [
+    {
+      "id": "allow-esc",
+      "pattern": "^\\u00e9$"
+    }
+  ],
+  "deny": [
+    {
+      "id": "deny-lit",
+      "pattern": "^é$"
+    }
+  ]
+}

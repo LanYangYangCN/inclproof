@@ -1,0 +1,11 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "whitelist",
+  "name": "词边界 \\b 超出可证明片段 → 弃权",
+  "allow": [
+    {
+      "id": "allow-word",
+      "pattern": "\\bfoo\\b"
+    }
+  ]
+}

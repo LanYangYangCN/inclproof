@@ -1,0 +1,11 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "whitelist",
+  "name": "嵌套量词展开超过 NFA 状态上限 → 放弃判定",
+  "allow": [
+    {
+      "id": "allow-huge",
+      "pattern": "^((a{32}){32}){32}$"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "schema": "wrong.schema.v1",
+  "kind": "whitelist",
+  "name": "x",
+  "allow": [
+    "a"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "whitelist",
+  "name": "大小写折叠：i 标志让 allow 与 deny 在 ADMIN 上重叠",
+  "allow": [
+    {
+      "id": "allow-alpha",
+      "pattern": "^[a-z]+$",
+      "flags": "i"
+    }
+  ],
+  "deny": [
+    {
+      "id": "deny-admin",
+      "pattern": "^ADMIN$",
+      "flags": "i"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "migration",
+  "name": "迁移扩围：v2 路径被新增放行",
+  "before": [
+    {
+      "id": "v1",
+      "pattern": "^/api/v1/.*"
+    }
+  ],
+  "after": [
+    {
+      "id": "v2",
+      "pattern": "^/api/v[12]/.*"
+    }
+  ]
+}

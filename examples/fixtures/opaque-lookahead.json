@@ -1,0 +1,17 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "whitelist",
+  "name": "负向前瞻超出可证明片段 → 弃权",
+  "allow": [
+    {
+      "id": "allow-api",
+      "pattern": "^/api/"
+    }
+  ],
+  "deny": [
+    {
+      "id": "deny-not-health",
+      "pattern": "^(?!health).*"
+    }
+  ]
+}

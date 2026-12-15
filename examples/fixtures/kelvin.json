@@ -1,0 +1,18 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "whitelist",
+  "name": "非 unicode 模式下 /k/i 不折叠 Kelvin 符号：两者不相交",
+  "allow": [
+    {
+      "id": "allow-k",
+      "pattern": "^k$",
+      "flags": "i"
+    }
+  ],
+  "deny": [
+    {
+      "id": "deny-kelvin",
+      "pattern": "^\\u212A$"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "routes",
+  "name": "路由部分遮蔽：一部分被截走，一部分仍可达（仅提示）",
+  "routes": [
+    {
+      "id": "route-export",
+      "pattern": "^/admin/export/.*"
+    },
+    {
+      "id": "route-admin",
+      "pattern": "^/admin/.*"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "routes",
+  "name": "要求覆盖全部输入，但空串无路由可走",
+  "routes": [
+    {
+      "id": "route-api",
+      "pattern": "^/api/"
+    },
+    {
+      "id": "route-admin",
+      "pattern": "^/admin/"
+    }
+  ],
+  "expectComplete": true
+}

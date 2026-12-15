@@ -1,0 +1,17 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "migration",
+  "name": "迁移回归：单位数 id 不再匹配",
+  "before": [
+    {
+      "id": "v1",
+      "pattern": "^/v1/users/\\d+$"
+    }
+  ],
+  "after": [
+    {
+      "id": "v2",
+      "pattern": "^/v1/users/\\d{2,}$"
+    }
+  ]
+}

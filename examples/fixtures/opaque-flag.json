@@ -1,0 +1,12 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "whitelist",
+  "name": "m 标志（多行锚点）超出可证明片段 → 弃权",
+  "allow": [
+    {
+      "id": "allow-multiline",
+      "pattern": "^/api/$",
+      "flags": "m"
+    }
+  ]
+}

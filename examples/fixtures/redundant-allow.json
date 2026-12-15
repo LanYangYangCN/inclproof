@@ -1,0 +1,15 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "whitelist",
+  "name": "冗余 allow：第二条被第一条完全覆盖（仅提示）",
+  "allow": [
+    {
+      "id": "allow-api",
+      "pattern": "^/api/.*"
+    },
+    {
+      "id": "allow-api-v1",
+      "pattern": "^/api/v1$"
+    }
+  ]
+}

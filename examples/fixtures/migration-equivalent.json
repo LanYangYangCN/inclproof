@@ -1,0 +1,17 @@
+{
+  "schema": "inclproof.policy.v1",
+  "kind": "migration",
+  "name": "迁移等价：两种写法接受同一语言",
+  "before": [
+    {
+      "id": "old",
+      "pattern": "^(?:cat|dog)s?$"
+    }
+  ],
+  "after": [
+    {
+      "id": "new",
+      "pattern": "^(?:cats?|dogs?)$"
+    }
+  ]
+}
